@@ -4,5 +4,14 @@
 %% Alumno (Apellidos, Nombre): Polo Ruiz, Nuria Paola               %%
 %%==================================================================%%
 
- Paso   Acción                       Notas
-====== ============================ ================================
+ Paso   Acción                       						Notas
+====== ============================ 						================================
+(04)	Crear RamaA
+(05)	Crear RamaB
+(06)	Desplazarse a la RamaA
+(07)	Crear archivo direccion.txt en RamaA
+(08)	Guardo los cambios en local (add + commit)
+(09)	Me desplazo a RamaB y el fichero direccion.txt en esa rama no está
+(10)	Creo de nuevo direccion.txt corrigiendo la dirección
+(13)	Fusionar la rama master con Rama A					Fusión fast-forward
+(13)	Fusionar la rama master con Rama B					Fusión con conflictos, se resuelven manualmente
