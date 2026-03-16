@@ -21,3 +21,8 @@
 (20)	Editado fichero calificaciones en RamaD
 (22)	Volver a RamaC
 (23)	Guardados cambios pendientes del fichero direccion.txt y commit
+(24)	Volver a rama master
+(25)	Fusion de ramaC								Fusión fast-forward
+(26)	Me muevo al directorio que cree para RamaD y mergeo con master
+(27)	Vuelvo al directorio inicial donde tengo el resto de ramas y fusiono RamaC
+(28)	Etiquetada rama master como Conseguido
