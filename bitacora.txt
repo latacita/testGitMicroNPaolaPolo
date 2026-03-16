@@ -14,4 +14,10 @@
 (09)	Me desplazo a RamaB y el fichero direccion.txt en esa rama no está
 (10)	Creo de nuevo direccion.txt corrigiendo la dirección
 (13)	Fusionar la rama master con Rama A					Fusión fast-forward
-(13)	Fusionar la rama master con Rama B					Fusión con conflictos, se resuelven manualmente
+(14)	Fusionar la rama master con Rama B					Fusión con conflictos, se resuelven manualmente
+(16)	Creada ramaC
+(18)	Editado fichero direccion.txt
+(19)	Creada RamaD en local y en remoto con git push -u
+(20)	Editado fichero calificaciones en RamaD
+(22)	Volver a RamaC
+(23)	Guardados cambios pendientes del fichero direccion.txt y commit
